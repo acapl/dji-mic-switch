@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.log
+*.pem
+*.p12
+*.keychain-db
+.sign-pass
+.fl*
